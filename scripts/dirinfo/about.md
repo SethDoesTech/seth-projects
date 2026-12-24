@@ -1,4 +1,6 @@
-# Assingment
+# Assingment:
+
+Project 1:
 
 `dirinfo` is a Bash utility that generates a summary of a given directory.
 
