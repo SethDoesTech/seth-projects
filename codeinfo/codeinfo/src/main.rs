@@ -2,14 +2,24 @@ use std::fs;
 use std::env;
 
 fn main() {
-    // Get directory and use flag arguments. 
-   let directory = env::args().nth(1).unwrap();
-   let arg = env::args().nth(2).unwrap();
-   let location = env::current_dir().unwrap();
+    // No argument passed, default behavior.
+   if env::args().count() == 1 {
+            println!("This is the default behavior.");
+            return;
+        }
    
-    if arg == "--recursive" || arg == "-r" {
-    println!("Recursive mode enabled.");
-} else {
-    println!("Non-recursive mode enabled.");
-}
+     for arg in env::args().skip(1) {
+        if arg == "--recursive" || arg == "-r"{
+            println!("This is recursive mode.");
+            return;
+        }
+    }
+    // Help flag block.
+   for arg in env::args().skip(1) {
+        if arg == "--help" || arg == "-h"{
+            println!("Usage: codeinfo <directory> ");
+            return;
+        }
+    }
+    
 }
