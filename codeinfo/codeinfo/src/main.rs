@@ -7,7 +7,7 @@ fn main() {
             println!("This is the default behavior.");
             return;
         }
-   
+    // Recursive mode.
      for arg in env::args().skip(1) {
         if arg == "--recursive" || arg == "-r"{
             println!("This is recursive mode.");
