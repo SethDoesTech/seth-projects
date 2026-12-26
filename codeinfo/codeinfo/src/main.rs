@@ -1,6 +1,5 @@
-use std::fs;
+use std::{env, fs};
 use std::io;
-use std::env;
 
 fn main() {
 // Declare variable directory and give it the value of any 
@@ -10,10 +9,19 @@ let _entries = fs::read_dir("/etc").unwrap();
    
     // No argument passed, default behavior.
    if env::args().count() == 1 {
-            for entry in fs::read_dir("."){
-                println!("Files scanned: {:?}", fs::read_dir("."));
-            }
+    let mut count = 0;
+
+    for entry in fs::read_dir(".").unwrap() {
+        let path = entry.unwrap().path();
+
+        if path.is_file() {
+            println!("{}", path.display());
+            count += 1;
         }
+    }
+
+    println!("Files scanned: {}", count);
+}
     // Recursive mode.
      for arg in env::args().skip(1) {
         if arg == "--recursive" || arg == "-r"{
