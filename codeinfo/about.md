@@ -1,5 +1,10 @@
-codeinfo is Rust program which looks over any programs in the 
+`codeinfo` is Rust program which looks over any programs in the 
 current directory and generates of summary of them. 
+
+I decided to do this in Rust because I want to learn Rust and I
+want this program to run fast. I'm going to need to reach for
+guidance or reusable code templates occassionally. Once I have
+this reference material, I think I'll be much better off.
 
 Usage:
 
