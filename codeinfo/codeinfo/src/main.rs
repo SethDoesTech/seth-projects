@@ -28,13 +28,18 @@ fn summarize(dir: &str) {
             _ => None,
         };
 
-        match (lang, fs::read(&path)) {
-            (Some(lang), Ok(bytes)) => {
+        let Some(lang) = lang else {
+            ignored += 1;
+            continue;
+        };
+
+        match fs::read(&path) {
+            Ok(bytes) => {
                 let row = langs.entry(lang).or_default();
                 row.0 += 1;
                 row.1 += bytes.split_inclusive(|&b| b == b'\n').count();
             }
-            _ => ignored += 1,
+            Err(_) => ignored += 1,
         }
     }
 
@@ -57,16 +62,11 @@ fn summarize(dir: &str) {
 }
 
 fn main() {
-// Declare variable directory and give it the value of any 
-// argument following the flag or lack there of. 
-let _directory: Vec<String> = env::args().collect();
-let _entries = fs::read_dir("/etc").unwrap();
-   
-// No argument passed, default behavior.
-if env::args().count() == 1 {
-    summarize(".");
-    return;
-}
+    // No argument passed, default behavior.
+    if env::args().count() == 1 {
+        summarize(".");
+        return;
+    }
 
     // Recursive mode.
      for arg in env::args().skip(1) {
