@@ -82,4 +82,12 @@ if env::args().count() == 1 {
             return;
         }
     }
+
+     // Directory argument.
+    for arg in env::args().skip(1) {
+        if !arg.starts_with('-') {
+            summarize(&arg);
+            return;
+        }
+    }
 }
