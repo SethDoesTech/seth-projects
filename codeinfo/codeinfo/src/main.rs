@@ -1,5 +1,7 @@
 use std::{env, fs};
 use std::io;
+use std::collections::HashMap;
+use std::time::Instant;
 
 fn main() {
 // Declare variable directory and give it the value of any 
