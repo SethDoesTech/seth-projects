@@ -34,4 +34,15 @@ Execution time: 0.003s
 
 # Result:
 
-Ungraded/incomplete.
+I recieved an A-. The two functions `summarize` and `summarize_recursive` share a lot of code, which I was
+admittedly very aware of. If I'm to be honest I
+currently have like 7/10 grasp of what's in those functions.
+I can follow them pretty well and even made some minor
+changes to them, but I absolutely could not rewrite them
+from scratch. 
+
+I also lost points for unnecessary disk reads and argument 
+handling. For my first "working" version, this is pretty good.
+
+Chat suggested I use `cargo fmt` and `cargo clippy`, I wanted
+to commit this version first though.
