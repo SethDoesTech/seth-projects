@@ -1,3 +1,5 @@
+# Assignment
+
 `codeinfo` is Rust program which looks over any programs in the 
 current directory and generates of summary of them. 
 
@@ -29,3 +31,7 @@ Total             22        1688
 Files scanned: 28
 Files ignored: 6
 Execution time: 0.003s
+
+# Result:
+
+Ungraded/incomplete.
