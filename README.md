@@ -17,3 +17,8 @@ Linux Pocket Guide 3rd Edition - Daniel J. Barrett
 
 Old but gold, got it for a few bucks. It's amazing how much of that book is the
 exact same in 2026. Highly recommend. 
+
+tony
+https://www.youtube.com/@tony-btw
+
+This guy makes amazing videos covering various programming and Linux concepts.
