@@ -1,5 +1,7 @@
 # Assignment
 
+Project 3
+
 `codeinfo` is Rust program which looks over any programs in the 
 current directory and generates of summary of them. 
 
